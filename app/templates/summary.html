@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сводка по заявкам</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Сводка по заявкам</h1>
+        <button
+            class="button button-secondary"
+            onclick="window.location.href='/tickets-page'"
+        >
+            К списку заявок
+        </button>
+    </header>
+
+    <main class="container">
+        <section class="panel">
+            <h2>Статистика по категориям</h2>
+
+            <div id="summaryContent">
+                Загрузка статистики...
+            </div>
+        </section>
+    </main>
+
+    <script src="/static/summary.js"></script>
+</body>
+</html>

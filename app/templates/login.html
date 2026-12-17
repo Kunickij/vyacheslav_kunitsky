@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход в систему</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main class="container">
+        <section class="panel">
+            <h1>Вход в систему</h1>
+
+            <form id="loginForm">
+                <div class="filter-group">
+                    <label for="email">Электронная почта</label>
+                    <input type="email" id="email" required>
+                </div>
+
+                <div class="filter-group">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" required>
+                </div>
+
+                <button type="submit" class="button">Войти</button>
+                <p id="loginMessage" class="message"></p>
+            </form>
+        </section>
+    </main>
+
+    <script src="/static/login.js"></script>
+</body>
+</html>

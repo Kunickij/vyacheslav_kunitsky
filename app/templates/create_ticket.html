@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Создание заявки</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Создание заявки</h1>
+        <button
+            class="button button-secondary"
+            onclick="window.location.href='/tickets-page'"
+        >
+            К списку заявок
+        </button>
+    </header>
+
+    <main class="container">
+        <section class="panel">
+            <form id="createTicketForm">
+                <label for="title">Название заявки</label>
+                <input
+                    type="text"
+                    id="title"
+                    maxlength="255"
+                    required
+                >
+
+                <label for="category">Категория</label>
+                <select id="category" required>
+                    <option value="">Загрузка категорий...</option>
+                </select>
+
+                <label for="description">Описание</label>
+                <textarea
+                    id="description"
+                    rows="6"
+                    required
+                ></textarea>
+
+                <button type="submit" class="button">
+                    Создать заявку
+                </button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+    </main>
+
+    <script src="/static/create_ticket.js"></script>
+</body>
+</html>

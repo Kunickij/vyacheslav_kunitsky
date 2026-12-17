@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточка заявки</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Карточка заявки</h1>
+        <button id="backButton" class="button button-secondary">
+            К списку заявок
+        </button>
+    </header>
+
+    <main class="container">
+        <section class="panel">
+            <div id="ticketDetails">
+                Загрузка заявки...
+            </div>
+
+            <div id="statusControls"></div>
+        </section>
+
+        <section class="panel">
+            <h2>Комментарии</h2>
+
+            <div id="commentsList">
+                Загрузка комментариев...
+            </div>
+
+            <form id="commentForm">
+                <label for="commentText">Новый комментарий</label>
+                <textarea id="commentText" required></textarea>
+                <button type="submit" class="button">
+                    Отправить
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <script src="/static/ticket_detail.js"></script>
+</body>
+</html>

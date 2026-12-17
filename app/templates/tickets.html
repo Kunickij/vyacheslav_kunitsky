@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Система поддержки заявок</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Система поддержки заявок</h1>
+        <button id="logoutButton" class="button button-secondary">
+            Выйти
+        </button>
+    </header>
+
+    <main class="container">
+        <section class="panel">
+            <div class="section-header">
+                <h2>Мои заявки</h2>
+                <button id="createTicketButton" class="button">
+                    Создать заявку
+                </button>
+            </div>
+
+            <div class="filters">
+                <div class="filter-group">
+                    <label for="statusFilter">Статус</label>
+                    <select id="statusFilter">
+                        <option value="">Все статусы</option>
+                        <option value="new">Новая</option>
+                        <option value="in_progress">В работе</option>
+                        <option value="closed">Закрыта</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="categoryFilter">Категория</label>
+                    <select id="categoryFilter">
+                        <option value="">Все категории</option>
+                    </select>
+                </div>
+
+                <button id="applyFiltersButton" class="button">
+                    Применить
+                </button>
+            </div>
+
+            <div id="message" class="message"></div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>№</th>
+                            <th>Название</th>
+                            <th>Категория</th>
+                            <th>Статус</th>
+                            <th>Дата создания</th>
+                            <th>Действие</th>
+                        </tr>
+                    </thead>
+                    <tbody id="ticketsTableBody">
+                        <tr>
+                            <td colspan="6">Загрузка заявок...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="pagination">
+                <button id="prevPageButton" class="button button-secondary">
+                    Назад
+                </button>
+
+                <span id="pageInfo">Страница 1</span>
+
+                <button id="nextPageButton" class="button button-secondary">
+                    Далее
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <script src="/static/tickets.js"></script>
+</body>
+</html>
