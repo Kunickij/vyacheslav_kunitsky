@@ -1,0 +1,1172 @@
+===== 00:07:37 =====
+25508   0.0    864 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519   0.0    864 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle  
+25536   0.0    864 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0   1376 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   1888 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1312 postgres: checkpointer   
+64182   0.0    816 postgres: background writer   
+64184   0.0    896 postgres: walwriter   
+64185   0.0   1312 postgres: autovacuum launcher   
+64186   0.0    864 postgres: logical replication launcher   
+16541   0.1   6464 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:07:39 =====
+25508   0.0    864 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519   0.0    864 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle  
+25536   0.0    864 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0   1376 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   1840 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    816 postgres: background writer   
+64184   0.0    736 postgres: walwriter   
+64185   0.0   1312 postgres: autovacuum launcher   
+64186   0.0    880 postgres: logical replication launcher   
+16541   0.1   5472 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:07:41 =====
+25508   0.0    880 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519   0.0    880 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle  
+25536   0.0    880 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0   1392 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2048 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    816 postgres: background writer   
+64184   0.0    880 postgres: walwriter   
+64185   0.0   1312 postgres: autovacuum launcher   
+64186   0.0    880 postgres: logical replication launcher   
+16541   0.1   6464 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:07:43 =====
+25508   0.0    880 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519   0.0    880 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle  
+25536   0.0    880 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0   1392 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    992 postgres: background writer   
+64184   0.0    768 postgres: walwriter   
+64185   0.0   1312 postgres: autovacuum launcher   
+64186   0.0    880 postgres: logical replication launcher   
+16541   0.2   6464 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:07:46 =====
+25508   0.0    880 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519   0.0    880 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle  
+25536   0.0    880 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0   1392 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    960 postgres: background writer   
+64184   0.0    768 postgres: walwriter   
+64185   0.0   1312 postgres: autovacuum launcher   
+64186   0.0    880 postgres: logical replication launcher   
+16541   0.1   6464 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:07:48 =====
+25508   0.0    864 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519   0.0    864 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle  
+25536   0.0    848 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0   1344 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.1   2080 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1232 postgres: checkpointer   
+64182   0.0    896 postgres: background writer   
+64184   0.0    720 postgres: walwriter   
+64185   0.0   1344 postgres: autovacuum launcher   
+64186   0.0    864 postgres: logical replication launcher   
+16541   0.0   6448 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:07:50 =====
+25508   0.0    880 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519   0.0    880 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle  
+25536   0.0    880 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0   1376 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2224 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1584 postgres: checkpointer   
+64182   0.0    800 postgres: background writer   
+64184   0.0    720 postgres: walwriter   
+64185   0.0   1360 postgres: autovacuum launcher   
+64186   0.0    880 postgres: logical replication launcher   
+16541   0.1   6464 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:07:52 =====
+25508   0.0    880 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519   0.0    880 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle  
+25536   0.0    880 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0   1376 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2416 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0    976 postgres: background writer   
+64184   0.0    864 postgres: walwriter   
+64185   0.0   1360 postgres: autovacuum launcher   
+64186   0.0    880 postgres: logical replication launcher   
+16541   0.1   6464 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:07:54 =====
+25508   0.9  45568 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519   4.5  46064 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle  
+25536   0.7  20848 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.3   7792 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2272 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0    944 postgres: background writer   
+64184   0.0    752 postgres: walwriter   
+64185   0.0   1360 postgres: autovacuum launcher   
+64186   0.0    880 postgres: logical replication launcher   
+16541   5.3  50864 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:07:56 =====
+25508   0.0  45536 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519   4.9  46096 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle  
+25536   8.5  45712 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.2  21696 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   1824 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0    944 postgres: background writer   
+64184   0.0    752 postgres: walwriter   
+64185   0.0   1360 postgres: autovacuum launcher   
+64186   0.0    880 postgres: logical replication launcher   
+16541   4.7 115856 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:07:58 =====
+25508   0.0  32608 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519   0.3  32528 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle  
+25536   0.1  32400 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   9.6  33312 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   1952 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0    848 postgres: background writer   
+64184   0.0    752 postgres: walwriter   
+64185   0.0   1360 postgres: autovacuum launcher   
+64186   0.0    880 postgres: logical replication launcher   
+16541   6.4  49024 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:08:00 =====
+25508   7.0  32640 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519   0.4  32912 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle  
+25536   0.3  45344 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   2.5  46096 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0    848 postgres: background writer   
+64184   0.0    752 postgres: walwriter   
+64185   0.0   2128 postgres: autovacuum launcher   
+64186   0.0    880 postgres: logical replication launcher   
+16541   6.0  49088 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:08:02 =====
+25508   0.8  43888 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519   0.3  43728 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle  
+25536   0.1  43328 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   2.6  45552 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2176 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0   1216 postgres: background writer   
+64184   0.0    976 postgres: walwriter   
+64185   0.0   1680 postgres: autovacuum launcher   
+64186   0.0    880 postgres: logical replication launcher   
+16541   5.0  48240 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:08:05 =====
+25508   0.8  45168 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519   0.7  45472 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle  
+25536   4.5  45424 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   2.6  45568 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2192 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0   1088 postgres: background writer   
+64184   0.0    960 postgres: walwriter   
+64185   0.0   1680 postgres: autovacuum launcher   
+64186   0.0    880 postgres: logical replication launcher   
+16541   6.1  48528 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:08:07 =====
+25508   0.6  45392 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519   0.3  45392 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle  
+25536   1.1  45376 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.3  45376 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2496 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0   1088 postgres: background writer   
+64184   0.0    960 postgres: walwriter   
+64185   0.0   1680 postgres: autovacuum launcher   
+64186   0.0    880 postgres: logical replication launcher   
+16541   4.7  48448 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:08:09 =====
+25508   0.4  45488 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  90.0  45664 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   1.4  45376 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.2  45504 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2416 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0    992 postgres: background writer   
+64184   0.0    928 postgres: walwriter   
+64185   0.0   1680 postgres: autovacuum launcher   
+64186   0.0   1728 postgres: logical replication launcher   
+16541  11.0  76176 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=2
+===== 00:08:11 =====
+25508   0.2  45984 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  90.4  45584 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.1  45472 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.1  45744 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2400 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0    960 postgres: background writer   
+64184   0.0    928 postgres: walwriter   
+64185   0.0   1680 postgres: autovacuum launcher   
+64186   0.0   1360 postgres: logical replication launcher   
+16541  11.4 141776 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=2
+===== 00:08:13 =====
+25508   1.0  45536 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  89.1  45376 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.1  45552 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.3  45712 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2144 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0   1104 postgres: background writer   
+64184   0.0    928 postgres: walwriter   
+64185   0.0   1648 postgres: autovacuum launcher   
+64186   0.0   1360 postgres: logical replication launcher   
+16541  11.4  76096 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=2
+===== 00:08:15 =====
+25508   1.5  45552 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  89.6  45344 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.1  45648 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.1  45824 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2192 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0    976 postgres: background writer   
+64184   0.0    928 postgres: walwriter   
+64185   0.0   1648 postgres: autovacuum launcher   
+64186   0.0   1360 postgres: logical replication launcher   
+16541  14.6  75968 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=2
+===== 00:08:17 =====
+25508   0.1  45856 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  92.4  45312 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.8  45792 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   1.7  45888 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2240 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0    976 postgres: background writer   
+64184   0.0    928 postgres: walwriter   
+64185   0.0   1648 postgres: autovacuum launcher   
+64186   0.0   1360 postgres: logical replication launcher   
+16541  10.2 141280 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=2
+===== 00:08:19 =====
+25508   0.8  45632 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  89.4  44960 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.2  45696 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.6  45888 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2208 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0    976 postgres: background writer   
+64184   0.0    928 postgres: walwriter   
+64185   0.0   1648 postgres: autovacuum launcher   
+64186   0.0   1360 postgres: logical replication launcher   
+16541  12.3  49792 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=2
+===== 00:08:21 =====
+25508   0.7  45872 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  89.2  44960 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.9  45648 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   8.2  46096 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0    976 postgres: background writer   
+64184   0.0    816 postgres: walwriter   
+64185   0.0   1648 postgres: autovacuum launcher   
+64186   0.0   1360 postgres: logical replication launcher   
+16541  16.2  58816 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:08:24 =====
+25508   0.0  45760 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  84.1  44944 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  45696 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  83.8  45904 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0   1232 postgres: background writer   
+64184   0.0    992 postgres: walwriter   
+64185   0.0   1648 postgres: autovacuum launcher   
+64186   0.0   1360 postgres: logical replication launcher   
+16541   9.1  54512 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:08:26 =====
+25508   0.0  32880 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  87.8  32176 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  32528 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  87.5  33088 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2416 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0   1104 postgres: background writer   
+64184   0.0    960 postgres: walwriter   
+64185   0.0   1728 postgres: autovacuum launcher   
+64186   0.0   1360 postgres: logical replication launcher   
+16541  15.1  53392 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:08:28 =====
+25508   0.0  32800 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  92.0  32192 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  32224 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  90.3  33024 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0   1104 postgres: background writer   
+64184   0.0    960 postgres: walwriter   
+64185   0.0   1728 postgres: autovacuum launcher   
+64186   0.0   1360 postgres: logical replication launcher   
+16541   9.8  53472 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:08:30 =====
+25508   0.0  31536 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  87.0  32160 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  32176 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  87.3  33008 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0   1104 postgres: background writer   
+64184   0.0    960 postgres: walwriter   
+64185   0.0   1728 postgres: autovacuum launcher   
+64186   0.0   1360 postgres: logical replication launcher   
+16541  15.0  42224 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:08:32 =====
+25508   0.0  31616 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  87.3  32000 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  31840 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  87.7  32448 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0   1104 postgres: background writer   
+64184   0.0    960 postgres: walwriter   
+64185   0.0   1728 postgres: autovacuum launcher   
+64186   0.0   1360 postgres: logical replication launcher   
+16541  14.7  37520 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:08:34 =====
+25508   0.0  30976 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  87.3  31776 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  31440 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  86.8  32096 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2432 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0   1104 postgres: background writer   
+64184   0.0    944 postgres: walwriter   
+64185   0.0   1728 postgres: autovacuum launcher   
+64186   0.0   1344 postgres: logical replication launcher   
+16541  15.9  34032 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:08:36 =====
+25508   0.0  30704 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  88.8  31680 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle in transaction  
+25536   0.0  30864 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  87.3  31888 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle in transaction  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0   1072 postgres: background writer   
+64184   0.0    944 postgres: walwriter   
+64185   0.0   2128 postgres: autovacuum launcher   
+64186   0.0   1344 postgres: logical replication launcher   
+16541  15.5  30128 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:08:38 =====
+25508   0.0  30688 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  89.2  31664 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  30848 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  87.8  31872 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2432 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1344 postgres: checkpointer   
+64182   0.0    976 postgres: background writer   
+64184   0.0    944 postgres: walwriter   
+64185   0.0   1728 postgres: autovacuum launcher   
+64186   0.0   1344 postgres: logical replication launcher   
+16541  14.3  30080 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:08:40 =====
+25508   0.0  30448 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  87.9  31440 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle in transaction  
+25536   0.0  30608 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  88.9  31664 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle in transaction  
+64179   0.0   2112 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1264 postgres: checkpointer   
+64182   0.0    928 postgres: background writer   
+64184   0.0    768 postgres: walwriter   
+64185   0.0   1584 postgres: autovacuum launcher   
+64186   0.0   1280 postgres: logical replication launcher   
+16541  13.3  30176 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:08:43 =====
+25508   0.0  30464 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  87.8  31440 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  30624 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  87.3  31664 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    944 postgres: background writer   
+64184   0.0    928 postgres: walwriter   
+64185   0.0   1600 postgres: autovacuum launcher   
+64186   0.0   1296 postgres: logical replication launcher   
+16541  14.4  29504 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:08:45 =====
+25508   0.0  30464 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  86.8  31440 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  30608 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  87.0  31648 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2480 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0   1104 postgres: background writer   
+64184   0.0    816 postgres: walwriter   
+64185   0.0   1600 postgres: autovacuum launcher   
+64186   0.0   1296 postgres: logical replication launcher   
+16541  14.4  29552 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=2
+===== 00:08:47 =====
+25508   0.0  30416 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  88.6  31456 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  30400 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  88.5  31520 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2176 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    944 postgres: background writer   
+64184   0.0    800 postgres: walwriter   
+64185   0.0   1504 postgres: autovacuum launcher   
+64186   0.0   1296 postgres: logical replication launcher   
+16541  13.2  29280 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:08:49 =====
+25508   0.0  30416 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  87.0  31440 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  30400 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  87.3  31520 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2688 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    944 postgres: background writer   
+64184   0.0    912 postgres: walwriter   
+64185   0.0   2112 postgres: autovacuum launcher   
+64186   0.0   1296 postgres: logical replication launcher   
+16541  15.0  29584 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:08:51 =====
+25508   0.0  30416 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  84.4  31440 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  30400 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  85.8  31520 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2400 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    944 postgres: background writer   
+64184   0.0    800 postgres: walwriter   
+64185   0.0   1712 postgres: autovacuum launcher   
+64186   0.0   1296 postgres: logical replication launcher   
+16541  13.9  29232 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:08:53 =====
+25508   0.0  30416 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  85.9  31456 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  30400 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  86.2  31520 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle in transaction  
+64179   0.0   2416 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0   1072 postgres: background writer   
+64184   0.0    800 postgres: walwriter   
+64185   0.0   1712 postgres: autovacuum launcher   
+64186   0.0   1296 postgres: logical replication launcher   
+16541   8.5  31040 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:08:55 =====
+25508   0.0  30416 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  88.4  31456 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  30400 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  86.5  31552 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2400 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    944 postgres: background writer   
+64184   0.0    800 postgres: walwriter   
+64185   0.0   1696 postgres: autovacuum launcher   
+64186   0.0   1296 postgres: logical replication launcher   
+16541  17.5  30944 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:08:57 =====
+25508   0.0  30416 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  87.6  31456 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle in transaction  
+25536   0.0  30400 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  86.5  31552 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2608 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    944 postgres: background writer   
+64184   0.0    800 postgres: walwriter   
+64185   0.0   1696 postgres: autovacuum launcher   
+64186   0.0   1296 postgres: logical replication launcher   
+16541  15.2  31248 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:08:59 =====
+25508   0.0  30368 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  87.6  31408 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  30352 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  87.4  31488 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2688 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    944 postgres: background writer   
+64184   0.0    800 postgres: walwriter   
+64185   0.0   2112 postgres: autovacuum launcher   
+64186   0.0   1280 postgres: logical replication launcher   
+16541  15.4  30704 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:01 =====
+25508   0.0  30368 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  91.0  31408 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  30352 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  89.8  31488 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    944 postgres: background writer   
+64184   0.0    800 postgres: walwriter   
+64185   0.0   1696 postgres: autovacuum launcher   
+64186   0.0   1280 postgres: logical replication launcher   
+16541  11.6  30832 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:04 =====
+25508   0.0  30368 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  87.9  31408 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  30352 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  88.3  31504 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2448 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0   1072 postgres: background writer   
+64184   0.0    912 postgres: walwriter   
+64185   0.0   1696 postgres: autovacuum launcher   
+64186   0.0   1280 postgres: logical replication launcher   
+16541  14.2  29040 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:06 =====
+25508   0.0  30272 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  85.4  31328 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  30256 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  85.5  31408 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2048 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    912 postgres: background writer   
+64184   0.0    800 postgres: walwriter   
+64185   0.0   1552 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541  14.8  28240 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:08 =====
+25508   0.0  30192 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  86.9  31184 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle in transaction  
+25536   0.0  30256 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  86.9  31520 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) BIND  
+64179   0.0   1664 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    912 postgres: background writer   
+64184   0.0    912 postgres: walwriter   
+64185   0.0   1440 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541   9.6  86496 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:09:10 =====
+25508   0.0  29888 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  86.5  30848 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  29888 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  86.2  31152 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   1952 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    912 postgres: background writer   
+64184   0.0    784 postgres: walwriter   
+64185   0.0   1440 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541  15.2  83792 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:12 =====
+25508   0.0  29888 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  87.3  30880 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  29888 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  87.0  31008 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2688 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    912 postgres: background writer   
+64184   0.0    784 postgres: walwriter   
+64185   0.0   2112 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541  14.2  26192 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:14 =====
+25508   0.0  29888 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  87.3  30880 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  29888 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  85.7  31008 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0   1040 postgres: background writer   
+64184   0.0    896 postgres: walwriter   
+64185   0.0   1712 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541  16.2  26512 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:16 =====
+25508   0.0  29888 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  87.5  30880 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  29888 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  89.4  31008 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    912 postgres: background writer   
+64184   0.0    784 postgres: walwriter   
+64185   0.0   1712 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541  13.4  26784 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:18 =====
+25508   0.0  29888 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  87.6  30864 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  29888 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  87.6  31008 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    912 postgres: background writer   
+64184   0.0    896 postgres: walwriter   
+64185   0.0   1712 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541  14.6  27008 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:20 =====
+25508   0.0  29888 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  87.7  30864 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  29888 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  89.4  31040 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    912 postgres: background writer   
+64184   0.0    896 postgres: walwriter   
+64185   0.0   1712 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541  12.2  27296 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:23 =====
+25508   0.0  29888 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  88.8  30864 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  29888 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  89.0  31024 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle in transaction  
+64179   0.0   2432 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    912 postgres: background writer   
+64184   0.0    896 postgres: walwriter   
+64185   0.0   1712 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541  13.1  27232 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:25 =====
+25508   0.0  29888 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  87.9  30864 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  29888 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  84.9  31024 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0   1040 postgres: background writer   
+64184   0.0    896 postgres: walwriter   
+64185   0.0   2112 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541  16.8  27488 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:27 =====
+25508   0.0  29856 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  26.3  30832 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  29856 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  24.7  30992 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   1648 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1264 postgres: checkpointer   
+64182   0.0    864 postgres: background writer   
+64184   0.0    736 postgres: walwriter   
+64185   0.0   1424 postgres: autovacuum launcher   
+64186   0.0   1232 postgres: logical replication launcher   
+16541   3.1  24896 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:29 =====
+25508   0.0  29808 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  92.4  30752 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  29808 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  92.6  30944 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   1824 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    864 postgres: background writer   
+64184   0.0    768 postgres: walwriter   
+64185   0.0   1440 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541   6.3  24592 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:31 =====
+25508   0.0  29776 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  58.3  30736 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  29776 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  58.7  30912 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2016 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1264 postgres: checkpointer   
+64182   0.0    848 postgres: background writer   
+64184   0.0    752 postgres: walwriter   
+64185   0.0   1408 postgres: autovacuum launcher   
+64186   0.0   1232 postgres: logical replication launcher   
+16541   7.2  24624 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:33 =====
+25508   0.0  29776 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  87.6  30736 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  29792 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  87.3  30912 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   1792 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1248 postgres: checkpointer   
+64182   0.0    832 postgres: background writer   
+64184   0.0    736 postgres: walwriter   
+64185   0.0   1392 postgres: autovacuum launcher   
+64186   0.0   1216 postgres: logical replication launcher   
+16541   9.1  24480 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=2
+===== 00:09:36 =====
+25508   0.0  29776 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  89.2  30736 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  29776 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  89.5  30896 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.1   2688 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1248 postgres: checkpointer   
+64182   0.0    976 postgres: background writer   
+64184   0.0    720 postgres: walwriter   
+64185   0.1   2096 postgres: autovacuum launcher   
+64186   0.0   1216 postgres: logical replication launcher   
+16541   9.6  24640 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:38 =====
+25508   0.0  29792 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  89.5  30768 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  29792 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  89.4  30896 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2416 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    992 postgres: background writer   
+64184   0.0    768 postgres: walwriter   
+64185   0.0   1760 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541  11.4  24592 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:40 =====
+25508   0.0  29792 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  88.3  30752 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  29792 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  87.7  30896 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2064 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    864 postgres: background writer   
+64184   0.0    752 postgres: walwriter   
+64185   0.0   1696 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541  13.3  24944 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:43 =====
+25508   0.0  29792 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  87.0  44288 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle in transaction  
+25536   0.0  29792 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  89.5  30912 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle in transaction  
+64179   0.0   2592 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    880 postgres: background writer   
+64184   0.0    880 postgres: walwriter   
+64185   0.0   1696 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541  14.0  41024 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:45 =====
+25508   0.0  29776 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  86.3  30992 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  29776 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  86.8  30912 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2384 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1264 postgres: checkpointer   
+64182   0.0   1024 postgres: background writer   
+64184   0.0    752 postgres: walwriter   
+64185   0.0   1648 postgres: autovacuum launcher   
+64186   0.0   1232 postgres: logical replication launcher   
+16541  12.9  29680 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:47 =====
+25508   0.0  29792 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  88.9  31008 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  29792 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  89.9  30928 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    992 postgres: background writer   
+64184   0.0    768 postgres: walwriter   
+64185   0.0   1648 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541  12.7  29920 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:49 =====
+25508   0.0  29792 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  87.6  30992 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  29792 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  87.5  30912 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    992 postgres: background writer   
+64184   0.0    880 postgres: walwriter   
+64185   0.0   2112 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541  13.1  30080 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:51 =====
+25508   0.0  22544 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  70.9  30816 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  22544 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  71.3  30896 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2096 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1264 postgres: checkpointer   
+64182   0.0    928 postgres: background writer   
+64184   0.0    720 postgres: walwriter   
+64185   0.0   1600 postgres: autovacuum launcher   
+64186   0.0   1232 postgres: logical replication launcher   
+16541   5.9  25408 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:53 =====
+25508   0.0  22560 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  91.9  30832 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  22560 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  91.9  30912 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+37892   0.0  11632 postgres: slavikkunickiy vyacheslav_kunitsky_perf [local] idle  
+64179   0.0   2592 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    864 postgres: background writer   
+64184   0.0    880 postgres: walwriter   
+64185   0.0   1504 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541   8.4  25376 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=6 active=3
+===== 00:09:55 =====
+25508   0.0  22560 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  90.6  30832 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  22560 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  91.6  30928 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2656 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0   1024 postgres: background writer   
+64184   0.0    768 postgres: walwriter   
+64185   0.0   1504 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541   9.9  25584 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:09:57 =====
+25508   0.0  22560 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  92.2  30832 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  22560 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  92.7  30912 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2624 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    896 postgres: background writer   
+64184   0.0    768 postgres: walwriter   
+64185   0.0   1504 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541   7.1  25776 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:09:59 =====
+25508   0.0  22560 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  70.0  30832 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  22560 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  71.3  31024 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.3   2624 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    880 postgres: background writer   
+64184   0.0    768 postgres: walwriter   
+64185   0.0   1840 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541   9.3  29616 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:10:02 =====
+25508   0.0  22528 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  46.6  30800 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  22528 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  46.5  30992 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   1984 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1264 postgres: checkpointer   
+64182   0.0    880 postgres: background writer   
+64184   0.0    752 postgres: walwriter   
+64185   0.0   1632 postgres: autovacuum launcher   
+64186   0.0   1232 postgres: logical replication launcher   
+16541   5.6  27888 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:10:04 =====
+25508   0.0  22544 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  89.3  30816 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  22544 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  89.2  30976 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   1712 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    848 postgres: background writer   
+64184   0.0    736 postgres: walwriter   
+64185   0.0   1424 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541  10.2  24896 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:10:06 =====
+25508   0.0  22544 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  86.5  30832 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  22544 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  86.3  30960 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2160 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    976 postgres: background writer   
+64184   0.0    720 postgres: walwriter   
+64185   0.0   1424 postgres: autovacuum launcher   
+64186   0.0   1232 postgres: logical replication launcher   
+16541  14.4  25040 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:10:08 =====
+25508   0.0  22560 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  85.0  30832 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  22560 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  85.9  30976 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2112 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    976 postgres: background writer   
+64184   0.0    880 postgres: walwriter   
+64185   0.0   1440 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541  15.5  25152 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:10:10 =====
+25508   0.0  22224 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  74.9  30816 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  22224 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  75.5  30976 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   1648 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1264 postgres: checkpointer   
+64182   0.0    848 postgres: background writer   
+64184   0.0    736 postgres: walwriter   
+64185   0.0   1424 postgres: autovacuum launcher   
+64186   0.0   1232 postgres: logical replication launcher   
+16541  10.2  24704 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:10:12 =====
+25508   0.0  22240 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  88.9  30816 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  22240 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  88.0  30976 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   1856 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    864 postgres: background writer   
+64184   0.0    880 postgres: walwriter   
+64185   0.0   1456 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541  14.1  24832 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:10:14 =====
+25508   0.0  22240 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  88.3  30848 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  22240 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  89.1  31008 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   1760 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0   1024 postgres: background writer   
+64184   0.0    768 postgres: walwriter   
+64185   0.0   1440 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541  12.4  25088 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=3
+===== 00:10:17 =====
+25508   0.0  22240 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  89.0  30848 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  22240 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  90.6  30992 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) SELECT  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    992 postgres: background writer   
+64184   0.0    768 postgres: walwriter   
+64185   0.0   1440 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541  11.0  25328 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:10:19 =====
+25508   0.0  22224 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  85.2  30816 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  22224 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964  84.9  30976 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1264 postgres: checkpointer   
+64182   0.0    864 postgres: background writer   
+64184   0.0    752 postgres: walwriter   
+64185   0.0   1424 postgres: autovacuum launcher   
+64186   0.0   1232 postgres: logical replication launcher   
+16541  11.2  24272 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=2
+===== 00:10:21 =====
+25508   0.0  22240 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  87.7  30832 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle in transaction  
+25536   0.0  22240 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0  31280 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2432 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    880 postgres: background writer   
+64184   0.0    752 postgres: walwriter   
+64185   0.0   1440 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541   9.0  27440 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=2
+===== 00:10:23 =====
+25508   0.0  22240 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  88.9  30832 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle in transaction  
+25536   0.0  22240 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0  31216 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2432 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    880 postgres: background writer   
+64184   0.0    880 postgres: walwriter   
+64185   0.0   1440 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541  10.8  27440 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=2
+===== 00:10:25 =====
+25508   0.0  16928 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  94.5  30832 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  16928 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0  24976 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2704 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0   1024 postgres: background writer   
+64184   0.0    768 postgres: walwriter   
+64185   0.0   1696 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541   4.6  24976 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=2
+===== 00:10:27 =====
+25508   0.0  16928 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  83.3  30832 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  16928 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0  24976 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2432 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    976 postgres: background writer   
+64184   0.0    736 postgres: walwriter   
+64185   0.0   1696 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541   4.8  24992 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=2
+===== 00:10:29 =====
+25508   0.0  16928 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  91.7  30864 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  16928 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0  24816 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   1680 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    960 postgres: background writer   
+64184   0.0    736 postgres: walwriter   
+64185   0.0   1440 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541   6.4  24704 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=2
+===== 00:10:31 =====
+25508   0.0  16928 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  90.6  30960 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  16928 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0  24816 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   1792 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    864 postgres: background writer   
+64184   0.0    736 postgres: walwriter   
+64185   0.0   1440 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541   6.5  30624 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=2
+===== 00:10:34 =====
+25508   0.0  16928 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  88.7  30960 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  16928 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0  24816 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2224 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    864 postgres: background writer   
+64184   0.0    752 postgres: walwriter   
+64185   0.0   1440 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541   8.7  30320 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=2
+===== 00:10:36 =====
+25508   0.0  16912 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  89.1  30928 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  16912 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0  24816 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+38484   0.0   5120 (postgres)
+64179   0.0   2688 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1264 postgres: checkpointer   
+64182   0.0   1024 postgres: background writer   
+64184   0.0    720 postgres: walwriter   
+64185   0.0   2112 postgres: autovacuum launcher   
+64186   0.0   1232 postgres: logical replication launcher   
+16541   9.1  30336 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=2
+===== 00:10:38 =====
+25508   0.0  16912 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519  90.2  30848 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) SELECT  
+25536   0.0  16912 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0  24784 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2288 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1264 postgres: checkpointer   
+64182   0.0    976 postgres: background writer   
+64184   0.0    864 postgres: walwriter   
+64185   0.0   1552 postgres: autovacuum launcher   
+64186   0.0   1232 postgres: logical replication launcher   
+16541   6.6  24992 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=2
+===== 00:10:40 =====
+25508   0.0  16928 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519   0.1  31344 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle  
+25536   0.0  16928 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0  24816 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   2432 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    992 postgres: background writer   
+64184   0.0    768 postgres: walwriter   
+64185   0.0   1568 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541   0.1  27520 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:10:42 =====
+25508   0.0  16416 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519   0.0  23152 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle  
+25536   0.0  16416 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0  16816 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   1936 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1280 postgres: checkpointer   
+64182   0.0    864 postgres: background writer   
+64184   0.0    736 postgres: walwriter   
+64185   0.0   1440 postgres: autovacuum launcher   
+64186   0.0   1248 postgres: logical replication launcher   
+16541   0.1  25840 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:10:44 =====
+25508   0.0   3712 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519   0.0   4048 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle  
+25536   0.0   3712 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0   4032 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   1696 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1248 postgres: checkpointer   
+64182   0.0    800 postgres: background writer   
+64184   0.0    720 postgres: walwriter   
+64185   0.0   1312 postgres: autovacuum launcher   
+64186   0.0   1168 postgres: logical replication launcher   
+16541   0.1   8352 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1
+===== 00:10:46 =====
+25508   0.0   3712 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59680) idle  
+25519   0.0   4048 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59714) idle  
+25536   0.0   3712 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(59803) idle  
+25964   0.0   4032 postgres: slavikkunickiy vyacheslav_kunitsky_perf ::1(60439) idle  
+64179   0.0   1712 /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+64181   0.0   1248 postgres: checkpointer   
+64182   0.0    976 postgres: background writer   
+64184   0.0    720 postgres: walwriter   
+64185   0.0   1312 postgres: autovacuum launcher   
+64186   0.0   1168 postgres: logical replication launcher   
+16541   0.1   8896 /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+connections=5 active=1

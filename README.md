@@ -255,3 +255,95 @@ JSON-поля:
 - Создание категорий и просмотр сводки доступны администратору.
 - Для несуществующей или недоступной пользователю заявки возвращается `404`.
 
+
+## 7. Нагрузочное тестирование (HW2)
+
+Нагрузочные сценарии находятся в каталоге `load/`:
+
+- `load/mixed.js` — смешанный профиль 12 операций API;
+- `load/heavy.js` — отдельная нагрузка на `GET /tickets/summary/categories`.
+
+Используется k6 с моделью открытой нагрузки `constant-arrival-rate`.
+Частота задаётся параметром `RATE`, длительность ступени — `DURATION`.
+
+### Установка инструментов
+
+На macOS:
+
+```bash
+brew install k6
+brew install py-spy
+
+```
+
+Проверка установки:
+
+```bash
+k6 version
+py-spy --version
+```
+
+### Подготовка измерительной БД
+
+Для нагрузочных тестов используется отдельная база `vyacheslav_kunitsky_perf`. Перед тестами примените миграции и наполните её тестовыми данными. Перед каждым новым прогоном повторяйте наполнение, так как сценарии создают записи.
+
+```bash
+set -a
+source .env
+set +a
+
+PERF_DATABASE_URL="postgresql+psycopg://slavikkunickiy@localhost:5432/vyacheslav_kunitsky_perf"
+
+MIGRATION_DATABASE_URL="$PERF_DATABASE_URL" .venv/bin/python -m alembic upgrade head
+
+DATABASE_URL="$PERF_DATABASE_URL" SEED_DATABASE_URL="$PERF_DATABASE_URL" .venv/bin/python scripts/seed.py --size large
+```
+
+Ожидаемое наполнение: 3 000 тестовых пользователей, 10 категорий, 50 000 заявок и 150 000 комментариев. Дополнительно создаётся администратор.
+
+### Запуск сервера для нагрузочного тестирования
+
+В отдельном терминале из корня проекта запустите приложение с подключением к измерительной БД:
+
+```bash
+set -a
+source .env
+set +a
+
+DATABASE_URL="postgresql+psycopg://slavikkunickiy@localhost:5432/vyacheslav_kunitsky_perf" .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8002
+```
+
+Сервер должен оставаться запущенным на протяжении теста. Проверка доступности: `http://127.0.0.1:8002/health`.
+
+### Запуск нагрузочных сценариев
+
+Смешанный профиль всех основных операций API ([load/mixed.js](load/mixed.js)):
+
+```bash
+RATE=1 DURATION=30s BASE_URL=http://127.0.0.1:8002 k6 run load/mixed.js
+```
+
+Отдельный тест тяжёлой операции `GET /tickets/summary/categories` ([load/heavy.js](load/heavy.js)):
+
+```bash
+RATE=1 DURATION=30s BASE_URL=http://127.0.0.1:8002 k6 run load/heavy.js
+```
+
+`RATE` задаёт целевое число итераций в секунду, `DURATION` — длительность ступени. Для авторизации сценариям нужны переменные `ADMIN_EMAIL` и `ADMIN_PASSWORD`, переданные через окружение. Авторизация выполняется один раз в setup и не включается в метрики нагрузки.
+
+В каждом сценарии заданы пороги: p95 времени ответа менее 500 мс и доля ошибок менее 1%.
+
+
+
+Для смешанного сценария задайте данные тестового пользователя и администратора:
+
+```bash
+export USER_EMAIL="seed_user_1@example.com"
+read -s USER_PASSWORD
+export USER_PASSWORD
+export ADMIN_EMAIL="seed_admin@example.com"
+read -s ADMIN_PASSWORD
+export ADMIN_PASSWORD
+```
+
+Для сценария `heavy.js` достаточно переменных `ADMIN_EMAIL` и `ADMIN_PASSWORD`. Используйте учётные записи, созданные при наполнении измерительной БД. Значения паролей не добавляйте в README или Git.
