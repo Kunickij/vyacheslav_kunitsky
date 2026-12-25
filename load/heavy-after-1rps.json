@@ -1,0 +1,149 @@
+{
+    "root_group": {
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+            "summary: expected successful response": {
+                "path": "::summary: expected successful response",
+                "id": "ffb2826b497fa3e8d6d19d33748cc5e5",
+                "passes": 31,
+                "fails": 0,
+                "name": "summary: expected successful response"
+            }
+        },
+        "name": ""
+    },
+    "metrics": {
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 32,
+            "value": 0
+        },
+        "http_req_blocked": {
+            "min": 0.006,
+            "med": 0.017,
+            "max": 8.521,
+            "p(90)": 0.05560000000000001,
+            "p(95)": 0.4934999999999989,
+            "avg": 0.31621875000000005
+        },
+        "iterations": {
+            "count": 31,
+            "rate": 1.029560782395786
+        },
+        "http_req_duration{phase:load}": {
+            "p(95)": 48.74649999999996,
+            "avg": 31.349129032258073,
+            "min": 6.206,
+            "med": 10.79,
+            "max": 541.355,
+            "p(90)": 24.878,
+            "thresholds": {
+                "p(95)<500": false
+            }
+        },
+        "http_reqs": {
+            "count": 32,
+            "rate": 1.0627724205375855
+        },
+        "http_req_waiting": {
+            "avg": 32.76774999999999,
+            "min": 6.027,
+            "med": 10.6395,
+            "max": 540.529,
+            "p(90)": 32.50830000000001,
+            "p(95)": 73.32609999999997
+        },
+        "http_req_failed{phase:load}": {
+            "passes": 0,
+            "fails": 31,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "checks": {
+            "passes": 31,
+            "fails": 0,
+            "value": 1
+        },
+        "http_req_tls_handshaking": {
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0,
+            "min": 0,
+            "med": 0
+        },
+        "data_sent": {
+            "count": 7614,
+            "rate": 252.87341281166175
+        },
+        "data_received": {
+            "count": 92790,
+            "rate": 3081.70790317758
+        },
+        "vus": {
+            "value": 0,
+            "min": 0,
+            "max": 0
+        },
+        "http_req_connecting": {
+            "avg": 0.15665625000000002,
+            "min": 0,
+            "med": 0,
+            "max": 4.121,
+            "p(90)": 0,
+            "p(95)": 0.40139999999999876
+        },
+        "http_req_duration{expected_response:true}": {
+            "avg": 33.10156250000001,
+            "min": 6.206,
+            "med": 10.817,
+            "max": 541.355,
+            "p(90)": 33.181400000000004,
+            "p(95)": 74.20609999999998
+        },
+        "http_req_sending": {
+            "avg": 0.06978125000000002,
+            "min": 0.025,
+            "med": 0.0465,
+            "max": 0.712,
+            "p(90)": 0.0835,
+            "p(95)": 0.10004999999999999
+        },
+        "http_req_receiving": {
+            "p(95)": 0.8049000000000001,
+            "avg": 0.26403124999999994,
+            "min": 0.071,
+            "med": 0.1685,
+            "max": 1.009,
+            "p(90)": 0.7119000000000001
+        },
+        "iteration_duration": {
+            "avg": 32.037465,
+            "min": 6.55175,
+            "med": 11.206208,
+            "max": 542.747,
+            "p(90)": 27.603375,
+            "p(95)": 51.58222899999996
+        },
+        "http_req_duration": {
+            "min": 6.206,
+            "med": 10.817,
+            "max": 541.355,
+            "p(90)": 33.181400000000004,
+            "p(95)": 74.20609999999998,
+            "avg": 33.10156250000001
+        },
+        "vus_max": {
+            "value": 1,
+            "min": 1,
+            "max": 1
+        }
+    },
+    "setup_data": {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiZXhwIjoxNzk4MTQ5NzY2fQ.Wz_PuWnJmcGDk4ESo9I7rVIFq0s6bPfJhdYfsDCNPUc"
+    }
+}

@@ -1,3 +1,4 @@
+import json
 
 from datetime import datetime, timezone
 
@@ -6,8 +7,10 @@ from sqlalchemy import select, func
 from sqlalchemy.orm import Session
 
 from app.database import get_db
+from app.queue import publish_event, redis_client
 from app.routers.auth import get_current_user
 from app.models import Category, Comment, Ticket, User
+from app.services.category_summary import calculate_categories_summary
 from app.schemas import (
     CommentCreate,
     CommentResponse,
@@ -50,6 +53,7 @@ def create_ticket(
     db.add(ticket)
     db.commit()
     db.refresh(ticket)
+    publish_event("ticket_created", ticket.id)
 
     return ticket
 
@@ -68,56 +72,17 @@ def get_categories_summary(
             detail="Недостаточно прав для просмотра сводки"
         )
 
-    categories = db.scalars(
-        select(Category).order_by(Category.id)
-    ).all()
+    try:
+        cached_summary = redis_client.get("category_summary")
 
-    summary = []
-    current_time = datetime.now(timezone.utc)
+        if cached_summary:
+            payload = json.loads(cached_summary)
+            return payload["data"]
 
-    for category in categories:
-        open_tickets = db.scalars(
-            select(Ticket).where(
-                Ticket.category_id == category.id,
-                Ticket.status.in_(["new", "in_progress"])
-            )
-        ).all()
+    except Exception:
+        pass
 
-        overdue_count = 0
-
-        for ticket in open_tickets:
-            first_reply_time = db.scalar(
-                select(func.min(Comment.created_at)).where(
-                    Comment.ticket_id == ticket.id,
-                    Comment.is_staff_reply.is_(True)
-                )
-            )
-
-            end_time = first_reply_time or current_time
-
-            response_minutes = (
-                end_time - ticket.created_at
-            ).total_seconds() / 60
-
-            if response_minutes > category.response_time_limit:
-                overdue_count += 1
-
-        total_open = len(open_tickets)
-
-        overdue_percentage = (
-            round(overdue_count / total_open * 100, 2)
-            if total_open > 0 else 0.0
-        )
-
-        summary.append({
-            "category_id": category.id,
-            "category_name": category.name,
-            "open_tickets_count": total_open,
-            "overdue_tickets_count": overdue_count,
-            "overdue_percentage": overdue_percentage,
-        })
-
-    return summary
+    return calculate_categories_summary(db)
 
 
 @router.get("/", response_model=list[TicketResponse])
@@ -206,6 +171,7 @@ def update_ticket_status(
 
     db.commit()
     db.refresh(ticket)
+    publish_event("ticket_status_updated", ticket.id)
 
     return ticket
 
@@ -312,5 +278,8 @@ def create_ticket_comment(
     db.add(comment)
     db.commit()
     db.refresh(comment)
+
+    if comment.is_staff_reply:
+        publish_event("staff_reply_created", ticket_id)
 
     return comment

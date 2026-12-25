@@ -32,6 +32,7 @@ TestingSessionLocal = sessionmaker(
     bind=test_engine,
 )
 
+
 @pytest.fixture
 def test_db():
     db = TestingSessionLocal()
@@ -130,7 +131,6 @@ def client(test_users):
     return TestClient(app)
 
 
-
 @pytest.fixture
 def admin_client(test_users):
     from fastapi.testclient import TestClient
@@ -140,3 +140,20 @@ def admin_client(test_users):
     )
 
     return TestClient(app)
+
+
+@pytest.fixture(autouse=True)
+def isolate_redis(monkeypatch):
+    from app.routers import tickets
+
+    monkeypatch.setattr(
+        tickets.redis_client,
+        "get",
+        lambda key: None,
+    )
+
+    monkeypatch.setattr(
+        tickets,
+        "publish_event",
+        lambda event_type, ticket_id: "test-event",
+    )

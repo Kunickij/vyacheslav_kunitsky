@@ -1,0 +1,149 @@
+{
+    "metrics": {
+        "http_req_connecting": {
+            "med": 0,
+            "max": 3.097,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.06972131147540984,
+            "min": 0
+        },
+        "http_req_receiving": {
+            "avg": 0.1430983606557377,
+            "min": 0.035,
+            "med": 0.115,
+            "max": 0.764,
+            "p(90)": 0.232,
+            "p(95)": 0.324
+        },
+        "vus": {
+            "value": 0,
+            "min": 0,
+            "max": 0
+        },
+        "data_sent": {
+            "count": 14545,
+            "rate": 483.0083506813971
+        },
+        "http_req_duration": {
+            "min": 2.94,
+            "med": 6.027,
+            "max": 103.404,
+            "p(90)": 16.713,
+            "p(95)": 45.526,
+            "avg": 11.752163934426234
+        },
+        "http_req_duration{expected_response:true}": {
+            "avg": 11.752163934426234,
+            "min": 2.94,
+            "med": 6.027,
+            "max": 103.404,
+            "p(90)": 16.713,
+            "p(95)": 45.526
+        },
+        "iterations": {
+            "count": 60,
+            "rate": 1.9924717113017412
+        },
+        "http_req_sending": {
+            "avg": 0.04457377049180325,
+            "min": 0.014,
+            "med": 0.029,
+            "max": 0.464,
+            "p(90)": 0.058,
+            "p(95)": 0.081
+        },
+        "data_received": {
+            "count": 179326,
+            "rate": 5955.033035014933
+        },
+        "http_req_failed{phase:load}": {
+            "fails": 60,
+            "passes": 0,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_req_duration{phase:load}": {
+            "avg": 10.24261666666667,
+            "min": 2.94,
+            "med": 5.889,
+            "max": 103.404,
+            "p(90)": 11.849400000000006,
+            "p(95)": 28.937099999999955,
+            "thresholds": {
+                "p(95)<500": false
+            }
+        },
+        "http_reqs": {
+            "count": 61,
+            "rate": 2.0256795731567703
+        },
+        "http_req_blocked": {
+            "avg": 0.13880327868852455,
+            "min": 0.004,
+            "med": 0.009,
+            "max": 6.447,
+            "p(90)": 0.036,
+            "p(95)": 0.048
+        },
+        "http_req_waiting": {
+            "avg": 11.564491803278688,
+            "min": 2.891,
+            "med": 5.923,
+            "max": 102.552,
+            "p(90)": 16.468,
+            "p(95)": 45.357
+        },
+        "vus_max": {
+            "min": 1,
+            "max": 1,
+            "value": 1
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 61,
+            "value": 0
+        },
+        "http_req_tls_handshaking": {
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0,
+            "min": 0
+        },
+        "checks": {
+            "fails": 0,
+            "passes": 60,
+            "value": 1
+        },
+        "iteration_duration": {
+            "avg": 10.757154216666668,
+            "min": 3.104542,
+            "med": 6.286,
+            "max": 105.129125,
+            "p(90)": 14.033429200000004,
+            "p(95)": 33.59172884999997
+        }
+    },
+    "setup_data": {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiZXhwIjoxNzk4MTQ5ODMwfQ.c8mYfvlSyBUasnSZSTt5hRnBFSx8lJ2yFPYf4I36lUk"
+    },
+    "root_group": {
+        "checks": {
+            "summary: expected successful response": {
+                "name": "summary: expected successful response",
+                "path": "::summary: expected successful response",
+                "id": "ffb2826b497fa3e8d6d19d33748cc5e5",
+                "passes": 60,
+                "fails": 0
+            }
+        },
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {}
+    }
+}

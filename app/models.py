@@ -73,3 +73,16 @@ class Comment(Base):
 
     user = relationship("User", back_populates="comments")
     ticket = relationship("Ticket", back_populates="comments")
+
+
+class ProcessedEvent(Base):
+    __tablename__ = "processed_events"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    event_id: Mapped[str] = mapped_column(String(100), unique=True, nullable=False)
+    event_type: Mapped[str] = mapped_column(String(100), nullable=False)
+    processed_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True),
+        nullable=False,
+        default=lambda: datetime.now(timezone.utc),
+    )

@@ -1,0 +1,259 @@
+{
+    "metrics": {
+        "vus": {
+            "value": 1,
+            "min": 0,
+            "max": 2
+        },
+        "http_req_failed{phase:load}": {
+            "passes": 4,
+            "fails": 56,
+            "thresholds": {
+                "rate<0.01": true
+            },
+            "value": 0.06666666666666667
+        },
+        "http_req_duration{phase:load}": {
+            "p(95)": 46.80459999999994,
+            "avg": 2013.9205333333334,
+            "min": 1.982,
+            "med": 10.0725,
+            "max": 60003.071,
+            "p(90)": 35.364900000000006,
+            "thresholds": {
+                "p(95)<500": false
+            }
+        },
+        "http_reqs": {
+            "count": 64,
+            "rate": 0.7831679871959867
+        },
+        "http_req_blocked": {
+            "avg": 0.5579531250000004,
+            "min": 0.003,
+            "med": 0.007,
+            "max": 28.811,
+            "p(90)": 0.0257,
+            "p(95)": 0.950699999999997
+        },
+        "http_req_failed": {
+            "passes": 4,
+            "fails": 60,
+            "value": 0.0625
+        },
+        "http_req_receiving": {
+            "min": 0,
+            "med": 0.099,
+            "max": 0.451,
+            "p(90)": 0.17479999999999998,
+            "p(95)": 0.20084999999999992,
+            "avg": 0.109203125
+        },
+        "iterations": {
+            "rate": 0.7342199879962374,
+            "count": 60
+        },
+        "http_req_duration": {
+            "min": 1.982,
+            "med": 11.2125,
+            "max": 60003.071,
+            "p(90)": 43.25900000000001,
+            "p(95)": 66.80144999999995,
+            "avg": 1891.2975781250002
+        },
+        "http_req_tls_handshaking": {
+            "p(95)": 0,
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0
+        },
+        "vus_max": {
+            "value": 3,
+            "min": 2,
+            "max": 3
+        },
+        "checks": {
+            "fails": 4,
+            "passes": 56,
+            "value": 0.9333333333333333
+        },
+        "data_received": {
+            "count": 95184,
+            "rate": 1164.766588957231
+        },
+        "http_req_duration{expected_response:true}": {
+            "avg": 16.91746666666667,
+            "min": 3.101,
+            "med": 10.0725,
+            "max": 122.707,
+            "p(90)": 35.364900000000006,
+            "p(95)": 45.834749999999985
+        },
+        "dropped_iterations": {
+            "rate": 0.012236999799937292,
+            "count": 1
+        },
+        "iteration_duration": {
+            "avg": 2014.9252867833334,
+            "min": 3.314,
+            "med": 11.463958000000002,
+            "max": 60005.505,
+            "p(90)": 36.869266100000004,
+            "p(95)": 47.10170449999994
+        },
+        "http_req_connecting": {
+            "med": 0,
+            "max": 27.187,
+            "p(90)": 0,
+            "p(95)": 0.903549999999997,
+            "avg": 0.500625,
+            "min": 0
+        },
+        "http_req_waiting": {
+            "p(90)": 43.15600000000001,
+            "p(95)": 66.56399999999995,
+            "avg": 1891.144765625,
+            "min": 1.888,
+            "med": 11.0845,
+            "max": 60003.054
+        },
+        "data_sent": {
+            "rate": 196.31818779039395,
+            "count": 16043
+        },
+        "http_req_sending": {
+            "avg": 0.04360937499999998,
+            "min": 0.013,
+            "med": 0.027,
+            "max": 0.56,
+            "p(90)": 0.057,
+            "p(95)": 0.07104999999999996
+        }
+    },
+    "setup_data": {
+        "adminToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiZXhwIjoxNzk4MDU5ODU5fQ.9gHZXyfd2Hmw6dVEy5U5kieaWB9NxELo7n8zxaBkoA4",
+        "categoryIds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+        ],
+        "ticketIds": [
+            146517,
+            114887,
+            144021,
+            102985,
+            109344,
+            122562,
+            118763,
+            127704,
+            146715,
+            141055,
+            139936,
+            111672,
+            107851,
+            147085,
+            147005,
+            114443,
+            141908,
+            140668,
+            109021,
+            103100
+        ],
+        "userToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2MDAyIiwiZXhwIjoxNzk4MDU5ODU5fQ.Waly3cufLRfn5xddkysQsW5TafwI084ckIi10RyrbMo"
+    },
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+            "GET /tickets/{ticket_id}: expected successful response": {
+                "id": "7c6b790530f24f83f73e5ae0f916d1e0",
+                "passes": 11,
+                "fails": 0,
+                "name": "GET /tickets/{ticket_id}: expected successful response",
+                "path": "::GET /tickets/{ticket_id}: expected successful response"
+            },
+            "POST /tickets/: expected successful response": {
+                "name": "POST /tickets/: expected successful response",
+                "path": "::POST /tickets/: expected successful response",
+                "id": "7761a6a1f11ce594ea5e839fce9ffabf",
+                "passes": 4,
+                "fails": 0
+            },
+            "POST /auth/register: expected successful response": {
+                "passes": 0,
+                "fails": 2,
+                "name": "POST /auth/register: expected successful response",
+                "path": "::POST /auth/register: expected successful response",
+                "id": "c3dbd7fd567dbb08d3ac07e1ba545de6"
+            },
+            "GET /tickets/{ticket_id}/response-time: expected successful response": {
+                "name": "GET /tickets/{ticket_id}/response-time: expected successful response",
+                "path": "::GET /tickets/{ticket_id}/response-time: expected successful response",
+                "id": "dd4403da7efe6c85cb3ede1868dded9f",
+                "passes": 2,
+                "fails": 0
+            },
+            "GET /tickets/: expected successful response": {
+                "passes": 12,
+                "fails": 0,
+                "name": "GET /tickets/: expected successful response",
+                "path": "::GET /tickets/: expected successful response",
+                "id": "4741f813c4a09b8e82ec8cb1d580f546"
+            },
+            "GET /auth/me: expected successful response": {
+                "name": "GET /auth/me: expected successful response",
+                "path": "::GET /auth/me: expected successful response",
+                "id": "222c9303c656884710a73f58bf40e901",
+                "passes": 5,
+                "fails": 0
+            },
+            "POST /tickets/{ticket_id}/comments: expected successful response": {
+                "passes": 8,
+                "fails": 0,
+                "name": "POST /tickets/{ticket_id}/comments: expected successful response",
+                "path": "::POST /tickets/{ticket_id}/comments: expected successful response",
+                "id": "ec0ecbf4185a87817a9f190739531232"
+            },
+            "GET /tickets/{ticket_id}/comments: expected successful response": {
+                "name": "GET /tickets/{ticket_id}/comments: expected successful response",
+                "path": "::GET /tickets/{ticket_id}/comments: expected successful response",
+                "id": "393d6a1a4439965dc257f9873600d897",
+                "passes": 7,
+                "fails": 0
+            },
+            "PATCH /tickets/{ticket_id}/status: expected successful response": {
+                "name": "PATCH /tickets/{ticket_id}/status: expected successful response",
+                "path": "::PATCH /tickets/{ticket_id}/status: expected successful response",
+                "id": "10d555cbabf81baeb4f943ab6ffeb3ba",
+                "passes": 4,
+                "fails": 0
+            },
+            "GET /categories/: expected successful response": {
+                "name": "GET /categories/: expected successful response",
+                "path": "::GET /categories/: expected successful response",
+                "id": "20682c99537d12e203b5e2ba02dae1b6",
+                "passes": 3,
+                "fails": 0
+            },
+            "GET /tickets/summary/categories: expected successful response": {
+                "id": "b3ff644e58a31fc71418ab6b24f30e1b",
+                "passes": 0,
+                "fails": 2,
+                "name": "GET /tickets/summary/categories: expected successful response",
+                "path": "::GET /tickets/summary/categories: expected successful response"
+            }
+        }
+    }
+}
